@@ -7,7 +7,7 @@
   "dependencies": {
     "@alpinejs/focus": "^3.10.5",
     "alpinejs": "^3.10.5",
-    "cacache": "^15.2.0",
+    "cacache": "^21.0.2",
     "phoenix": "file:../../../deps/phoenix",
     "phoenix_html": "file:../../../deps/phoenix_html",
     "phoenix_live_view": "file:../../../deps/phoenix_live_view",
@@ -17,7 +17,7 @@
     "@babel/core": "^7.0.0",
     "@babel/preset-env": "^7.0.0",
     "babel-loader": "^8.0.0",
-    "copy-webpack-plugin": "^6.4.1",
+    "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^6.7.1",
     "css-minimizer-webpack-plugin": "^3.4.1",
     "dot-prop": ">=4.2.1",
