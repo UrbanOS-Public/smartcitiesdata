@@ -19,9 +19,9 @@
     "file-loader": "^6.2.0",
     "material-design-icons": "^3.0.1",
     "mini-css-extract-plugin": "^2.6.0",
-    "node-sass": "^7.0.0",
+    "node-sass": "^9.0.0",
     "normalize.css": "^8.0.1",
-    "sass-loader": "^12.6.0",
+    "sass-loader": "^17.1.1",
     "terser-webpack-plugin": "^5.3.1",
     "webpack": "^5.99.7",
     "webpack-cli": "^4.0.0"
